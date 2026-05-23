@@ -1,0 +1,22 @@
+{
+  "name": "x402station-agent-skills",
+  "owner": {
+    "name": "x402station.io",
+    "email": "hello@x402station.io"
+  },
+  "metadata": {
+    "description": "Agent skill for using x402station.io as an independent pre-payment safety layer before paying x402 endpoints.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "x402station",
+      "description": "Use when an agent, SDK, coding assistant, or router is about to pay or integrate an x402 endpoint and needs independent endpoint risk signals before PAYMENT-SIGNATURE.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/x402station"
+      ]
+    }
+  ]
+}

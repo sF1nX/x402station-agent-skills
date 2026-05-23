@@ -1,0 +1,18 @@
+{
+  "name": "x402station-agent-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent skill for using x402station.io as an independent pre-payment safety layer before paying x402 endpoints.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sF1nX/x402station-agent-skills.git"
+  },
+  "keywords": [
+    "agent-skill",
+    "claude-code-plugin",
+    "x402",
+    "x402station",
+    "agentic-commerce"
+  ]
+}
